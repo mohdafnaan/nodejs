@@ -1,0 +1,15 @@
+{
+  "name": "learnnodejs",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "for learning nodejs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "mohammed afnaan",
+  "license": "ISC",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}
