@@ -10,6 +10,7 @@
   "author": "mohammed afnaan",
   "license": "ISC",
   "dependencies": {
+    "chalk": "^5.6.2",
     "readline-sync": "^1.4.10"
   }
 }
